@@ -1,0 +1,10 @@
+TPYM Protecciones V10.5 · edición móvil preliminar
+Paquete PWA para iPhone y Android; no es una aplicación de App Store.
+
+1. Descomprimí el ZIP. Subí los seis archivos juntos a la carpeta que publica GitHub Pages. Para un repo nuevo de prueba, suele ser main / (root) en Settings > Pages. No subas el ZIP cerrado.
+2. Abrí el enlace HTTPS de Pages en Safari y confirmá que diga Versión 10.5. Compartir > Agregar a pantalla de inicio. Activá Abrir como app web si aparece.
+3. Abrila desde el ícono con conexión una vez. Cerrala y volvé a abrirla en modo avión para comprobar el arranque sin conexión. Las referencias externas requieren internet.
+4. Si venís de otra URL, exportá el respaldo JSON del historial ekorRP e importalo en la nueva. Los firmwares guardados de ekor.rpa son locales a la URL y al dispositivo; no van en el respaldo de ekorRP.
+
+Solo publicar código y datos ficticios donde corresponda. GitHub Pages puede exponer públicamente el sitio. No cargar datos internos, documentación reservada ni respaldos en el repositorio.
+La versión móvil no modifica las fórmulas ni valida ajustes para un relé en servicio.
