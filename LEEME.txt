@@ -1,2 +1,1 @@
-TPYM Protecciones V10 PWA
-Publicar todos los archivos juntos en un alojamiento HTTPS autorizado. Para prueba con datos ficticios, descomprimir y subir la carpeta a https://app.netlify.com/drop (puede requerir cuenta). Abrir la URL en Safari y elegir Compartir > Añadir a pantalla de inicio. En Chrome/Edge usar Instalar si aparece. Abrir con conexión primero y comprobar después en modo avión. El historial local del HTML anterior no migra automáticamente a la nueva URL: usar respaldo si está disponible. No publicar datos institucionales sin autorización. Motor V10 preliminar, sin validación técnica de campo.
+V18. Subir todos los archivos a la raíz de GitHub Pages. In.A manual o por potencia trifásica. Confirmar escalón real y validar ajustes antes de servicio.
